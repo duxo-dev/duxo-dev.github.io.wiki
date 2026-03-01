@@ -1,4 +1,4 @@
-## Custom Hats
+# Custom Hats
 
 This is a semi guide for making Custom Hats
 
@@ -7,7 +7,7 @@ This guide will only show you how to make the Model, Texture the Model and Expor
 Want a guide for your own Texture Packs? I recommend following [This Tutorial](https://www.youtube.com/watch?v=b4fGIpVMd8o)
 
 
-# Step 1
+## Step 1
 
 Download [BlockBench](https://www.blockbench.net)
 
@@ -40,8 +40,9 @@ Now, it should show something like this!
 <img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/11d2b259-8fe5-4776-9642-66c541124e15" />
 
 
+## Step 2
 
-## Click on Java Block/Item then Create New Model
+### Click on Java Block/Item then Create New Model
 
 <img width="974" height="535" alt="image" src="https://github.com/user-attachments/assets/b977deb4-c751-4561-a23a-e28e1b3e1ab5" />
 
@@ -59,5 +60,7 @@ Now, it should show something like this!
 <img width="228" height="65" alt="image" src="https://github.com/user-attachments/assets/dc63a83b-fd2c-44ec-aa7c-17b013f6116a" />
 
 (put your model and texture anywhere) 
+
+## Final Step!
 
 ## Send the Model and Texture to Me!!
