@@ -46,11 +46,13 @@ Now, it should show something like this!
 
 <img width="974" height="535" alt="image" src="https://github.com/user-attachments/assets/b977deb4-c751-4561-a23a-e28e1b3e1ab5" />
 
-## [IMPORTANT!!] For the File Name you MUST have it all lowercase and NO SPACES
+**[IMPORTANT!!] For the File Name you MUST have it all lowercase and NO SPACES**
 
 <img width="547" height="382" alt="image" src="https://github.com/user-attachments/assets/b24dc9de-cde1-4e72-91f2-f79d64d5d00e" />
 
-## Now, make your model and texture it!
+## Step 3
+
+### Now, make your model and texture it!
 
 <img width="606" height="458" alt="image" src="https://github.com/user-attachments/assets/464ae920-b5ab-4566-ab42-29cd4d90a144" />
 
